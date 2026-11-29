@@ -1,0 +1,12 @@
+services:
+  go-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: example-api
+
+    ports:
+      - "3300:3300"
+
+    restart: unless-stopped
