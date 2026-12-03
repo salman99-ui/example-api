@@ -1,0 +1,15 @@
+name: Hello Github Actions
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Message
+        run: echo "Hello Github Actions"
+      - name: Show Current Directory
+        run: pwd
