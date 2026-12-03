@@ -3,7 +3,14 @@ name: Hello Github Actions
 on:
   push:
     branches:
+      - development
+  pull_request:
+    branches:
+      - main
       - master
+
+env:
+  APP_NAME: my-go-api
 
 jobs:
   hello:
@@ -11,5 +18,7 @@ jobs:
     steps:
       - name: Print Message
         run: echo "Hello Github Actions"
+      - name: Print env
+        run: echo "$APP_NAME"
       - name: Show Current Directory
         run: pwd
