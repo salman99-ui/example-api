@@ -3,6 +3,10 @@ name: Hello Github Actions
 on:
   push:
     branches:
+      - development
+  pull_request:
+    branches:
+      - main
       - master
 
 jobs:
