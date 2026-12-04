@@ -26,4 +26,5 @@ jobs:
           else
             echo "Secret is configured"
           fi
-  
+
+          
