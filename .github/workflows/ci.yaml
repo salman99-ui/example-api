@@ -24,4 +24,4 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
       - name: Build Image
-        run: docker build -f Dockerfile -t s4lm4n95/example-api:v5 
+        run: docker build -t s4lm4n95/example-api:v5 .
