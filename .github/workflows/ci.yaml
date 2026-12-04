@@ -16,13 +16,8 @@ jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
-      - name: Check secret
-        env:
-          DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
-        run: |
-          if [ -z "$DOCKER_PASSWORD" ]; then
-            echo "Secret is missing or empty"
-            exit 1
-          else
-            echo "Secret is configured"
-          fi
+      - name: Login to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
