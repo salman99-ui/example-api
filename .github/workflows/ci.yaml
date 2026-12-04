@@ -16,14 +16,10 @@ jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
-      - name: Check Docker password secret
-        env:
-          DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
-        run: |
-          if [ -z "$DOCKER_PASSWORD" ]; then
-            echo "Secret is missing or empty"
-            exit 1
-          else
-            echo "Secret is configured"
-          fi
-          
+      - name: Login to docker hub
+        run: | 
+          echo "${{ secrets.DOCKER_PASSWORD }}"
+      - name: Print env
+        run: echo "$APP_NAME"
+      - name: Show Current Directory
+        run: pwd
