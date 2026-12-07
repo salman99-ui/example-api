@@ -27,3 +27,5 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: s4lm4n95/example-api:latest
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
