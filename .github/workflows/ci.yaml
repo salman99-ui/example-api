@@ -27,4 +27,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: s4lm4n95/my-go-api:latest
+          tags: s4lm4n95/example-api:latest
