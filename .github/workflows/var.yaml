@@ -1,0 +1,17 @@
+name: Learning Var
+
+on:
+  push:
+    branchs:
+      - development
+env:
+  APP_NAME: example-api
+
+jobs:
+  test:
+    name: Output Echo
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show Var
+        run:  echo "$APP_NAME"
+
