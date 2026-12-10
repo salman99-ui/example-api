@@ -35,9 +35,6 @@ jobs:
     needs: [test]
     environment: DOCKER_PASSWORD
     steps:
-      - name: Download Artifact
-        uses: actions/download-artifact@v8
-      
       - name: Check downloaded file
         run: |
           ls -lh
