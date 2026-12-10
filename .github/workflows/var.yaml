@@ -15,3 +15,12 @@ jobs:
       - name: Show Var
         run:  echo "$APP_NAME"
 
+  test2:
+    name: Show var 2
+    env:
+      APP_ENV: production
+    runs-on: ubuntu-latest
+    steps:
+      - name: show var
+        run: echo "ENV $APP_ENV"
+
