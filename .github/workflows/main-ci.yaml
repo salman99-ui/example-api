@@ -41,6 +41,9 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
 
+      - name: Checkout code
+        uses: actions/checkout@v4
+
       - name: Build and push Dockerhub
         uses: actions/build-push-action@v7
         with:
