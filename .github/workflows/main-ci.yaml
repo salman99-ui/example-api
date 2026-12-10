@@ -32,7 +32,7 @@ jobs:
   push:
     name: Push Build
     runs-on: ubuntu
-    needs: [test, build]
+    needs: [test]
     environment: DOCKER_PASSWORD
     steps:
       - name: Download Artifact
