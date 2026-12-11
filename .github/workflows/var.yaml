@@ -33,5 +33,5 @@ jobs:
         run: echo "$APP_URL"
 
       - name: show error
-        if: failure()
+        if: success()
         run:  echo "Show error"
