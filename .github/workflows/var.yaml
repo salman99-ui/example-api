@@ -27,3 +27,10 @@ jobs:
       - name: show success
         if: success()
         run: echo "Success show var"
+
+      - name: error
+        run: echo "$APP_URL"
+
+      - name: show error
+        if: error()
+        run:  echo "Show error"
