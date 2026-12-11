@@ -17,6 +17,7 @@ jobs:
 
   test2:
     name: Show var 2
+    needs: test2
     env:
       APP_ENV: production
     runs-on: ubuntu-latest
