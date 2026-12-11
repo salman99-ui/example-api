@@ -37,5 +37,5 @@ jobs:
         run:  echo "Show error"
 
       - name: show on development
-        if: github.ref_name == 'development'
-        run: echo "run on dev only"
+        if: github.ref_name == 'development' && github.event_name == 'push'
+        run: echo "run on dev only and push event"
