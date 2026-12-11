@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Show Var
-        run:  echo "$APP_NAME"
+        run: echo "$APP_NAME"
 
   test2:
     name: Show var 2
@@ -24,3 +24,6 @@ jobs:
       - name: show var
         run: echo "ENV $APP_ENV"
 
+      - name: show success
+        if: success()
+        run: echo "Success show var"
