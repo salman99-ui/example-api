@@ -35,3 +35,7 @@ jobs:
       - name: show error
         if: success()
         run:  echo "Show error"
+
+      - name: show on development
+        if: github.ref_name == 'development'
+        run: echo "run on dev only"
